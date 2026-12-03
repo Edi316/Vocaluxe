@@ -99,6 +99,35 @@ jobs:
           Pop-Location
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
+      - name: Add .NET runtime to 7Z package
+        shell: pwsh
+        env:
+          FILENAME: ${{ steps.package.outputs.filename }}
+        run: |
+          $stage = Join-Path $Env:RUNNER_TEMP 'portable'
+          $publish = Join-Path $Env:RUNNER_TEMP 'publish'
+          New-Item -ItemType Directory -Force $stage | Out-Null
+          msbuild Vocaluxe/Vocaluxe.csproj /t:Publish /nologo /verbosity:minimal /p:NoBuild=true /p:PortableRuntime=true `
+              "/p:Configuration=$Env:BUILD_CONFIGURATION" "/p:Platform=$Env:ARCH" "/p:PublishDir=$publish\"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item (Join-Path $publish 'Vocaluxe.exe') $stage
+
+          $releases = Invoke-RestMethod 'https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json'
+          $runtime = $releases.releases[0].'aspnetcore-runtime'
+          $file = $runtime.files | Where-Object name -eq "aspnetcore-runtime-win-$Env:ARCH.zip" | Select-Object -First 1
+          if (-not $file) { throw "No ASP.NET Core runtime $($runtime.version) for win-$Env:ARCH found" }
+          Write-Host "ASP.NET Core runtime: $($runtime.version)"
+          $archive = Join-Path $Env:RUNNER_TEMP 'aspnetcore-runtime.zip'
+          Invoke-WebRequest $file.url -OutFile $archive -MaximumRetryCount 5 -RetryIntervalSec 15
+          if ((Get-FileHash $archive -Algorithm SHA512).Hash -ne $file.hash) { throw 'Hash of the ASP.NET Core runtime does not match' }
+          7z x -y "-o$(Join-Path $stage 'dotnet')" $archive
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+          Push-Location $stage
+          7z a "$Env:GITHUB_WORKSPACE/dist/$Env:FILENAME" *
+          Pop-Location
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
       - name: Upload release package artifact
         uses: actions/upload-artifact@v7
         with:
