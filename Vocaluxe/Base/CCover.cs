@@ -39,7 +39,7 @@ namespace Vocaluxe.Base
         private const string _NoCoverName = "No Cover";
         private const string _NoCoverNameAlt = "NoCover";
         private const string _CoverCacheFolderName = "CoverCache";
-        private const int _CoverCacheVersion = 1;
+        private const int _CoverCacheVersion = 2;
         private static readonly Dictionary<string, CTextureRef> _Covers = new Dictionary<string, CTextureRef>();
         private static readonly Dictionary<ECoverGeneratorType, CCoverGenerator> _CoverGenerators = new Dictionary<ECoverGeneratorType, CCoverGenerator>();
         private static readonly List<SThemeCover> _CoverThemes = new List<SThemeCover>();
@@ -109,25 +109,7 @@ namespace Vocaluxe.Base
                     return _Covers[text];
             }
 
-            CTextureRef texture;
-            if (_TryLoadCachedCover(text, type, firstSong, out texture))
-            {
-                lock (_Covers)
-                {
-                    if (!_CoverExists(text))
-                        _Covers.Add(text, texture);
-                    else
-                    {
-                        var existingTexture = _Covers[text];
-                        CDraw.RemoveTexture(ref texture);
-                        texture = existingTexture;
-                    }
-                }
-
-                return texture;
-            }
-
-            texture = CDraw.CopyTexture(NoCover);
+            var texture = CDraw.CopyTexture(NoCover);
             var startGeneration = false;
 
             lock (_Covers)
@@ -150,6 +132,13 @@ namespace Vocaluxe.Base
                 Task.Factory.StartNew(() =>
                 {
                     _CancelToken.Token.ThrowIfCancellationRequested();
+
+                    var cachedBmp = _TryLoadCachedCover(text, type, firstSong);
+                    if (cachedBmp != null)
+                    {
+                        CDraw.EnqueueTextureUpdate(texture, cachedBmp);
+                        return;
+                    }
 
                     var firstCoverPath = firstSong != null ? Path.Combine(firstSong.Folder, firstSong.Cover) : null;
                     var coverBmp = !_CoverGenerators.ContainsKey(type)
@@ -251,7 +240,7 @@ namespace Vocaluxe.Base
                 {
                     theme = xml.Deserialize<SThemeCover>(Path.Combine(folderPath, file));
                 }
-                catch (CXmlException e)
+                catch (Exception e) when (e is CXmlException || e is System.Xml.XmlException)
                 {
                     CLog.Error("Error loading cover theme " + file + ": " + e);
                     continue;
@@ -371,23 +360,21 @@ namespace Vocaluxe.Base
             }
         }
         
-        private static bool _TryLoadCachedCover(string text, ECoverGeneratorType type, CSong firstSong, out CTextureRef texture)
+        private static SKBitmap _TryLoadCachedCover(string text, ECoverGeneratorType type, CSong firstSong)
         {
-            texture = null;
             try
             {
                 var coverTheme = _GetCoverTheme();
                 var cachePath = _GetCoverCacheFilePath(text, type, firstSong, coverTheme);
                 if (!File.Exists(cachePath))
-                    return false;
+                    return null;
 
-                texture = CDraw.AddTexture(cachePath);
-                return texture != null;
+                return CHelper.LoadBitmap(cachePath);
             }
             catch (Exception e)
             {
                 CLog.Error("Error loading generated cover cache: " + e);
-                return false;
+                return null;
             }
         }
 

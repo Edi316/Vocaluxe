@@ -20,6 +20,10 @@
     <RuntimeIdentifier Condition="'$(Platform)' == 'x86'">win-x86</RuntimeIdentifier>
     <RuntimeIdentifier Condition="'$(Platform)' == 'x64'">win-x64</RuntimeIdentifier>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(IsWindowsConfig)' == 'true' And '$(PortableRuntime)' == 'true'">
+    <AppHostRelativeDotNet>dotnet</AppHostRelativeDotNet>
+    <AppHostDotNetSearch>AppRelative;Global</AppHostDotNetSearch>
+  </PropertyGroup>
   <PropertyGroup Condition="'$(IsLinuxConfig)' == 'true' And '$(Platform)' == 'x64'">
     <RuntimeIdentifier>linux-x64</RuntimeIdentifier>
   </PropertyGroup>
@@ -32,7 +36,7 @@
     <Compile Remove="Animations\**" />
     <Compile Remove="Base\Font\**" />
     <None Remove="Animations\**;Base\Font\**" />
-    <Compile Remove="Lib\Draw\CDirect3D.cs;Lib\Sound\Record\NAudio\CNAudioRecord.cs;Lib\Webcam\CAForgeNet.cs" Condition="'$(IsWindowsConfig)' != 'true'" />
+    <Compile Remove="Lib\Draw\CDirect3D.cs;Lib\Sound\Record\NAudio\CNAudioRecord.cs" Condition="'$(IsWindowsConfig)' != 'true'" />
   </ItemGroup>
 
   <ItemGroup>
@@ -53,8 +57,6 @@
     <PackageReference Include="vocaluxe.dependencies.gstreamersharp" Version="1.0.1" />
     <PackageReference Include="vocaluxe.dependencies.portaudiosharp" Version="1.0.3" />
     <PackageReference Include="NAudio.Wasapi" Version="3.3.0" />
-    <PackageReference Include="System.Drawing.Common" Version="10.0.14" />
-    <PackageReference Include="vocaluxe.dependencies.aforgevideo" Version="1.0.1" />
     <PackageReference Include="Vortice.D3DCompiler" Version="3.8.3" />
     <PackageReference Include="Vortice.Direct3D11" Version="3.8.3" />
     <PackageReference Include="vocaluxe.dependencies.hidapi" Version="1.0.4" />
@@ -102,6 +104,19 @@
     <Message Text="FFmpeg is missing - download started: $(FFmpegZipAddress)" Importance="normal" Condition="'$(FFmpegDownload)' == 'true'" />
     <DownloadFile SourceUrl="$(FFmpegZipAddress)" DestinationFolder="$(FFmpegZipFolder)" DestinationFileName="ffmpeg_$(Platform).zip" Condition="'$(FFmpegDownload)' == 'true'" />
     <Unzip SourceFiles="$(FFmpegZipFolder)ffmpeg_$(Platform).zip" DestinationFolder="$(TargetDir)libs\unmanaged\" Condition="'$(FFmpegDownload)' == 'true'" />
+  </Target>
+
+  <Target Name="portaudioAfterBuild" AfterTargets="Build" Condition="'$(IsWindowsConfig)' == 'true'">
+    <PropertyGroup>
+      <PortAudioVersion>19.7.0</PortAudioVersion>
+      <PortAudioZipAddress>https://github.com/Vocaluxe/VocaluxeDependencies/raw/master/zips/dependencies/portaudio_$(Platform).zip</PortAudioZipAddress>
+      <PortAudioZipFolder>$(MSBuildProjectDirectory)\$(IntermediateOutputPath)</PortAudioZipFolder>
+      <PortAudioZipFile>portaudio-$(PortAudioVersion)_$(Platform).zip</PortAudioZipFile>
+    </PropertyGroup>
+    <Message Text="PortAudio is missing - download started: $(PortAudioZipAddress)" Importance="normal" Condition="!Exists('$(PortAudioZipFolder)$(PortAudioZipFile)')" />
+    <DownloadFile SourceUrl="$(PortAudioZipAddress)" DestinationFolder="$(PortAudioZipFolder)" DestinationFileName="$(PortAudioZipFile)" Condition="!Exists('$(PortAudioZipFolder)$(PortAudioZipFile)')" />
+    <Unzip SourceFiles="$(PortAudioZipFolder)$(PortAudioZipFile)" DestinationFolder="$(TargetDir)libs\unmanaged\" SkipUnchangedFiles="false" />
+    <Delete Files="$(TargetDir)libs\unmanaged\portaudio.pdb" />
   </Target>
 
   <Target Name="copyWebAppAfterBuild" AfterTargets="Build">
