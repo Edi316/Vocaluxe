@@ -22,6 +22,7 @@ env:
 
 jobs:
   build:
+    name: Windows x64
     runs-on: windows-2025 # Windows Server 2025 with Visual Studio 2026
     timeout-minutes: 60
     outputs:
@@ -146,6 +147,7 @@ jobs:
 
   # macOS (Apple Silicon): self-contained app as disk image, see HowToBuildMac.md
   macos:
+    name: macOS arm64
     runs-on: macos-15 # Apple Silicon (the app is built for macOS 14 anyway)
     timeout-minutes: 60
     env:
@@ -201,6 +203,7 @@ jobs:
           compression-level: 0 # already compressed
 
   release:
+    name: Release
     needs: [build, macos]
     # the Windows build is required, a failed macOS build doesn't stop the release
     if: ${{ !cancelled() && needs.build.result == 'success' }}
