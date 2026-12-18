@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <SkinSystemVersion>4</SkinSystemVersion>
+  <Info>
+    <Name>Default</Name>
+    <Author>Edi316</Author>
+    <VersionMajor>1</VersionMajor>
+    <VersionMinor>0</VersionMinor>
+  </Info>
+  <Colors />
+  <Skins>
+    <PartyModeIcon>PartyModeIcon.png</PartyModeIcon>
+  </Skins>
+  <Videos />
+</root>
