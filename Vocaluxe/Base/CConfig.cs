@@ -244,6 +244,8 @@ namespace Vocaluxe.Base
             public EOffOn ServerActive;
             [DefaultValue(EOffOn.TR_CONFIG_OFF)]
             public EOffOn ServerEncryption;
+            [DefaultValue(EOffOn.TR_CONFIG_ON)]
+            public EOffOn ShowQueueInMainMenu;
             [DefaultValue(3000)]
             public int ServerPort;
             [DefaultValue(70)]
