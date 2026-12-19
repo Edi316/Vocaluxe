@@ -115,7 +115,7 @@ namespace Vocaluxe.Base
 
         public struct SConfigTheme
         {
-            [XmlElement("Name"), DefaultValue("Tonix Remix")]
+            [XmlElement("Name"), DefaultValue("Tonix")]
             public string Theme;
             [DefaultValue("Notes")]
             public string Skin;
