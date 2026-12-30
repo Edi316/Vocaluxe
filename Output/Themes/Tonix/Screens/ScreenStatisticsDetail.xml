@@ -1,0 +1,1470 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Screen xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Informations>
+    <ScreenName>ScreenStatisticsDetail</ScreenName>
+    <ScreenVersion>3</ScreenVersion>
+  </Informations>
+  <Backgrounds>
+    <Background Name="Background1">
+      <Type>Video</Type>
+      <SlideShowTextures />
+      <Video>BG_Video</Video>
+      <Skin>BG_Default</Skin>
+      <Color Name="BackgroundColor" />
+    </Background>
+  </Backgrounds>
+  <Statics>
+    <Static Name="StaticMenuBar">
+      <Skin />
+      <Color Name="BackgroundColorAlpha" />
+      <Rect>
+        <X>0</X>
+        <Y>60</Y>
+        <W>1920</W>
+        <H>67.5</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticList">
+      <Skin>CoverTextBackground</Skin>
+      <Color Name="StaticColorAlpha" />
+      <Rect>
+        <X>90</X>
+        <Y>185</Y>
+        <W>1740</W>
+        <H>771</H>
+        <Z>1</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRowStripe1">
+      <Skin>ButtonTile</Skin>
+      <Color Name="ButtonMainColor" />
+      <Rect>
+        <X>90</X>
+        <Y>236</Y>
+        <W>1740</W>
+        <H>60</H>
+        <Z>0.8</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRowStripe3">
+      <Skin>ButtonTile</Skin>
+      <Color Name="ButtonMainColor" />
+      <Rect>
+        <X>90</X>
+        <Y>356</Y>
+        <W>1740</W>
+        <H>60</H>
+        <Z>0.8</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRowStripe5">
+      <Skin>ButtonTile</Skin>
+      <Color Name="ButtonMainColor" />
+      <Rect>
+        <X>90</X>
+        <Y>476</Y>
+        <W>1740</W>
+        <H>60</H>
+        <Z>0.8</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRowStripe7">
+      <Skin>ButtonTile</Skin>
+      <Color Name="ButtonMainColor" />
+      <Rect>
+        <X>90</X>
+        <Y>596</Y>
+        <W>1740</W>
+        <H>60</H>
+        <Z>0.8</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRowStripe9">
+      <Skin>ButtonTile</Skin>
+      <Color Name="ButtonMainColor" />
+      <Rect>
+        <X>90</X>
+        <Y>716</Y>
+        <W>1740</W>
+        <H>60</H>
+        <Z>0.8</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRowStripe11">
+      <Skin>ButtonTile</Skin>
+      <Color Name="ButtonMainColor" />
+      <Rect>
+        <X>90</X>
+        <Y>836</Y>
+        <W>1740</W>
+        <H>60</H>
+        <Z>0.8</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank1">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>243</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar1">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>242</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank2">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>303</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar2">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>302</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank3">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>363</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar3">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>362</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank4">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>423</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar4">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>422</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank5">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>483</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar5">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>482</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank6">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>543</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar6">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>542</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank7">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>603</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar7">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>602</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank8">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>663</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar8">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>662</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank9">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>723</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar9">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>722</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank10">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>783</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar10">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>782</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank11">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>843</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar11">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>842</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRank12">
+      <Skin />
+      <Color Name="Top1Color" />
+      <Rect>
+        <X>118</X>
+        <Y>903</Y>
+        <W>64</W>
+        <H>46</H>
+        <Z>0.5</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticAvatar12">
+      <Skin />
+      <Color Name="Visible" />
+      <Rect>
+        <X>206</X>
+        <Y>902</Y>
+        <W>48</W>
+        <H>48</H>
+        <Z>0</Z>
+      </Rect>
+    </Static>
+    <Static Name="StaticRowSelection">
+      <Skin>ButtonTile</Skin>
+      <Color Name="AccentSelColor" />
+      <Rect>
+        <X>90</X>
+        <Y>236</Y>
+        <W>1740</W>
+        <H>60</H>
+        <Z>0.7</Z>
+      </Rect>
+    </Static>
+  </Statics>
+  <Texts>
+    <Text Name="TextTitle">
+      <X>90</X>
+      <Y>75</Y>
+      <Z>-1</Z>
+      <H>40.5</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextFilter">
+      <X>1830</X>
+      <Y>75</Y>
+      <Z>-1</Z>
+      <H>40.5</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextHint">
+      <X>90</X>
+      <Y>1050</Y>
+      <Z>0</Z>
+      <H>24</H>
+      <MaxW>1740</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Bottom</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text>TR_SCREENSTATISTICS_DETAILHINT</Text>
+    </Text>
+    <Text Name="TextSummary">
+      <X>90</X>
+      <Y>140</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>1740</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextHeader1">
+      <X>150</X>
+      <Y>195</Y>
+      <Z>-1</Z>
+      <H>32</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextHeader2">
+      <X>266</X>
+      <Y>195</Y>
+      <Z>-1</Z>
+      <H>32</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextHeader3">
+      <X>1080</X>
+      <Y>195</Y>
+      <Z>-1</Z>
+      <H>32</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextHeader4">
+      <X>1800</X>
+      <Y>195</Y>
+      <Z>-1</Z>
+      <H>32</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow1Column1">
+      <X>150</X>
+      <Y>249.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow1Column2">
+      <X>266</X>
+      <Y>248.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow1Column3">
+      <X>1080</X>
+      <Y>250.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow1Column4">
+      <X>1800</X>
+      <Y>248.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow2Column1">
+      <X>150</X>
+      <Y>309.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow2Column2">
+      <X>266</X>
+      <Y>308.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow2Column3">
+      <X>1080</X>
+      <Y>310.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow2Column4">
+      <X>1800</X>
+      <Y>308.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow3Column1">
+      <X>150</X>
+      <Y>369.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow3Column2">
+      <X>266</X>
+      <Y>368.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow3Column3">
+      <X>1080</X>
+      <Y>370.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow3Column4">
+      <X>1800</X>
+      <Y>368.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow4Column1">
+      <X>150</X>
+      <Y>429.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow4Column2">
+      <X>266</X>
+      <Y>428.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow4Column3">
+      <X>1080</X>
+      <Y>430.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow4Column4">
+      <X>1800</X>
+      <Y>428.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow5Column1">
+      <X>150</X>
+      <Y>489.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow5Column2">
+      <X>266</X>
+      <Y>488.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow5Column3">
+      <X>1080</X>
+      <Y>490.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow5Column4">
+      <X>1800</X>
+      <Y>488.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow6Column1">
+      <X>150</X>
+      <Y>549.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow6Column2">
+      <X>266</X>
+      <Y>548.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow6Column3">
+      <X>1080</X>
+      <Y>550.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow6Column4">
+      <X>1800</X>
+      <Y>548.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow7Column1">
+      <X>150</X>
+      <Y>609.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow7Column2">
+      <X>266</X>
+      <Y>608.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow7Column3">
+      <X>1080</X>
+      <Y>610.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow7Column4">
+      <X>1800</X>
+      <Y>608.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow8Column1">
+      <X>150</X>
+      <Y>669.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow8Column2">
+      <X>266</X>
+      <Y>668.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow8Column3">
+      <X>1080</X>
+      <Y>670.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow8Column4">
+      <X>1800</X>
+      <Y>668.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow9Column1">
+      <X>150</X>
+      <Y>729.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow9Column2">
+      <X>266</X>
+      <Y>728.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow9Column3">
+      <X>1080</X>
+      <Y>730.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow9Column4">
+      <X>1800</X>
+      <Y>728.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow10Column1">
+      <X>150</X>
+      <Y>789.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow10Column2">
+      <X>266</X>
+      <Y>788.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow10Column3">
+      <X>1080</X>
+      <Y>790.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow10Column4">
+      <X>1800</X>
+      <Y>788.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow11Column1">
+      <X>150</X>
+      <Y>849.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow11Column2">
+      <X>266</X>
+      <Y>848.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow11Column3">
+      <X>1080</X>
+      <Y>850.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow11Column4">
+      <X>1800</X>
+      <Y>848.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow12Column1">
+      <X>150</X>
+      <Y>909.4</Y>
+      <Z>-1</Z>
+      <H>36</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Center</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow12Column2">
+      <X>266</X>
+      <Y>908.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>734</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow12Column3">
+      <X>1080</X>
+      <Y>910.4</Y>
+      <Z>-1</Z>
+      <H>34</H>
+      <MaxW>300</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Left</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Normal</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+    <Text Name="TextRow12Column4">
+      <X>1800</X>
+      <Y>908.5</Y>
+      <Z>-1</Z>
+      <H>38</H>
+      <MaxW>0</MaxW>
+      <Color Name="TextColor" />
+      <SelColor Name="TextSelColor" />
+      <Align>Right</Align>
+      <ResizeAlign>Center</ResizeAlign>
+      <Style>Bold</Style>
+      <Font>Outline</Font>
+      <Text />
+    </Text>
+  </Texts>
+  <ProgressBars>
+    <ProgressBar Name="ProgressBarRow1">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>260</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow2">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>320</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow3">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>380</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow4">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>440</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow5">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>500</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow6">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>560</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow7">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>620</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow8">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>680</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow9">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>740</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow10">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>800</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow11">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>860</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+    <ProgressBar Name="ProgressBarRow12">
+      <SkinBackground>PointsBarBG</SkinBackground>
+      <SkinForeground />
+      <SkinProgressLeft />
+      <SkinProgressMid />
+      <SkinProgressRight />
+      <ColorBackground Name="StaticColorAlpha" />
+      <ColorForeground Name="Invisible" />
+      <Direction>Right</Direction>
+      <AnimateMovement>TR_CONFIG_OFF</AnimateMovement>
+      <AnimateColoring>TR_CONFIG_OFF</AnimateColoring>
+      <ProgressColors>
+        <ProgressColor>
+          <From>0</From>
+          <Color Name="AccentSelColor" />
+        </ProgressColor>
+      </ProgressColors>
+      <Rect>
+        <X>1410</X>
+        <Y>920</Y>
+        <W>190</W>
+        <H>12</H>
+        <Z>0</Z>
+      </Rect>
+    </ProgressBar>
+  </ProgressBars>
+  <ScreenSettings />
+</Screen>
